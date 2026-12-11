@@ -7,19 +7,20 @@
 Summary:	Simple calculations with RGB colors
 Summary(pl.UTF-8):	Proste obliczenia na kolorach RGB
 Name:		perl-Color-Calc
-Version:	1.05
-Release:	2
+Version:	1.074
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Color/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	615e24e1183f1335b70d63c19b499677
+# Source0-md5:	0b0ba7d5b5cab45f91797c900b1838f1
 URL:		http://search.cpan.org/dist/Color-Calc/
 BuildRequires:	perl-Graphics-ColorNames
 BuildRequires:	perl-Graphics-ColorNames-WWW
 BuildRequires:	perl-Graphics-ColorObject
 BuildRequires:	perl-Params-Validate
 BuildRequires:	perl-devel >= 1:5.8.0
+BuildRequires:	perl-Test-NoWarnings
 BuildRequires:	rpm-perlprov >= 4.1-13
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
